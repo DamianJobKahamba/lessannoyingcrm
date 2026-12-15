@@ -1,0 +1,601 @@
+record_id,period,funder,sector,relationship,request_k,alignment,awarded
+1,Apr 2025,Corporate,Arts,Prior funder,175,9.6,1
+2,Jun 2026,Foundation,Social services,New funder,304,9.3,0
+3,Oct 2026,Foundation,Health,New funder,94,6.2,0
+4,Apr 2025,Federal,Arts,New funder,273,6.7,0
+5,Feb 2025,Federal,Health,New funder,10,3.6,1
+6,Nov 2025,State,Health,Prior funder,12,8.1,1
+7,Oct 2025,Foundation,Environment,New funder,223,7.2,0
+8,May 2026,Foundation,Health,Prior funder,65,5.1,0
+9,Oct 2026,State,Education,New funder,222,6.9,0
+10,Mar 2026,Foundation,Education,Prior funder,221,8.4,0
+11,Sep 2025,State,Education,Prior funder,161,7.4,1
+12,Apr 2026,Corporate,Arts,New funder,162,5.2,0
+13,Apr 2026,Foundation,Social services,New funder,143,6.8,1
+14,Nov 2025,Corporate,Social services,Prior funder,187,7.9,1
+15,Sep 2025,Foundation,Health,Prior funder,369,6.8,0
+16,Jan 2026,State,Health,New funder,72,6.0,0
+17,Jan 2025,Foundation,Education,New funder,179,9.2,1
+18,Oct 2026,Corporate,Social services,New funder,36,5.4,1
+19,Jun 2026,Foundation,Social services,New funder,220,6.6,0
+20,Mar 2025,State,Education,New funder,52,8.4,1
+21,Sep 2025,Foundation,Health,Prior funder,355,10.0,1
+22,Apr 2025,Foundation,Health,New funder,10,8.8,1
+23,Apr 2025,Foundation,Education,New funder,22,7.1,1
+24,Jan 2025,Foundation,Environment,Prior funder,322,7.6,0
+25,Jul 2026,Corporate,Education,New funder,414,4.3,0
+26,Feb 2026,State,Social services,New funder,217,9.7,1
+27,Jun 2026,Foundation,Health,New funder,177,5.7,0
+28,Apr 2025,State,Education,Prior funder,87,3.0,0
+29,Jan 2025,Foundation,Education,Prior funder,10,4.9,1
+30,Aug 2025,Corporate,Health,New funder,139,4.8,0
+31,Jun 2025,Federal,Arts,Prior funder,124,5.9,1
+32,Dec 2026,State,Arts,Prior funder,46,3.8,0
+33,Apr 2026,State,Health,New funder,96,5.2,0
+34,Aug 2026,Foundation,Health,New funder,196,6.2,0
+35,Aug 2025,Foundation,Health,Prior funder,166,5.6,0
+36,Feb 2025,Corporate,Education,Prior funder,133,6.3,0
+37,Nov 2025,State,Environment,Prior funder,192,5.9,1
+38,Nov 2026,Foundation,Health,New funder,59,9.2,1
+39,Feb 2025,Federal,Social services,New funder,12,7.0,0
+40,Oct 2025,Corporate,Arts,New funder,20,7.6,0
+41,Nov 2025,Corporate,Health,Prior funder,215,4.4,0
+42,Dec 2025,Corporate,Arts,Prior funder,111,5.6,0
+43,Mar 2026,Foundation,Social services,Prior funder,53,6.3,1
+44,Sep 2026,Foundation,Education,Prior funder,68,7.2,1
+45,Jun 2025,Foundation,Arts,Prior funder,23,7.1,0
+46,Nov 2025,Foundation,Arts,New funder,226,6.0,0
+47,Jun 2026,Foundation,Education,New funder,62,3.8,0
+48,Apr 2025,Foundation,Education,New funder,10,4.6,0
+49,Jun 2025,Federal,Education,Prior funder,16,8.2,1
+50,Jun 2025,State,Education,Prior funder,197,6.7,1
+51,Aug 2025,State,Health,New funder,100,5.6,0
+52,Jul 2025,Foundation,Health,Prior funder,252,8.5,1
+53,Jul 2026,Foundation,Education,New funder,134,6.2,1
+54,Jan 2026,Federal,Arts,New funder,138,5.6,0
+55,Mar 2026,State,Environment,New funder,247,9.6,0
+56,Jan 2025,Foundation,Health,New funder,83,5.0,0
+57,Apr 2026,Federal,Education,New funder,146,8.3,1
+58,Mar 2025,Foundation,Social services,Prior funder,89,8.0,0
+59,Feb 2026,Corporate,Education,Prior funder,370,7.4,0
+60,Aug 2026,State,Health,Prior funder,12,4.7,1
+61,Mar 2026,Foundation,Education,Prior funder,249,6.0,1
+62,Dec 2026,Foundation,Health,New funder,182,5.6,1
+63,Aug 2025,Foundation,Social services,New funder,223,7.8,0
+64,Mar 2025,State,Health,New funder,10,8.7,1
+65,May 2025,Foundation,Health,Prior funder,296,6.8,1
+66,Jun 2026,Foundation,Environment,Prior funder,129,6.8,1
+67,Mar 2026,Foundation,Health,Prior funder,181,4.2,0
+68,Sep 2025,Foundation,Social services,Prior funder,62,7.2,0
+69,Aug 2025,Corporate,Health,New funder,79,5.2,1
+70,Mar 2025,Foundation,Health,Prior funder,209,2.9,0
+71,Jan 2026,Foundation,Health,Prior funder,237,8.7,0
+72,Dec 2025,State,Education,Prior funder,50,8.9,1
+73,Feb 2026,Federal,Education,New funder,339,5.3,0
+74,Jan 2025,Foundation,Social services,Prior funder,10,7.9,0
+75,Feb 2026,Foundation,Education,Prior funder,218,5.7,1
+76,Jul 2026,Foundation,Education,Prior funder,10,7.2,1
+77,Sep 2025,Corporate,Social services,Prior funder,10,6.3,1
+78,Dec 2026,State,Health,New funder,54,4.7,0
+79,Jan 2025,Foundation,Arts,Prior funder,71,6.1,1
+80,Jan 2025,Corporate,Health,New funder,228,4.1,0
+81,Oct 2025,State,Social services,New funder,268,9.4,0
+82,Jan 2025,State,Arts,Prior funder,138,6.1,0
+83,Jul 2025,Foundation,Social services,New funder,19,9.1,1
+84,Aug 2026,Foundation,Education,New funder,93,8.4,1
+85,May 2025,Foundation,Health,Prior funder,66,4.6,0
+86,Jan 2025,Federal,Health,Prior funder,297,9.8,0
+87,Mar 2025,Foundation,Education,Prior funder,343,9.7,1
+88,Apr 2026,Federal,Health,Prior funder,189,5.6,0
+89,Mar 2025,Foundation,Social services,New funder,291,3.2,0
+90,Oct 2025,State,Education,New funder,44,4.1,0
+91,Oct 2025,Foundation,Environment,New funder,37,8.9,1
+92,Mar 2025,Foundation,Arts,New funder,46,6.6,0
+93,Feb 2025,State,Education,New funder,187,7.2,0
+94,Jan 2026,State,Health,New funder,228,7.6,0
+95,Aug 2025,Foundation,Arts,Prior funder,129,5.6,1
+96,Nov 2025,Foundation,Health,Prior funder,109,5.4,0
+97,Apr 2025,Foundation,Environment,Prior funder,170,7.6,1
+98,Oct 2025,Corporate,Health,New funder,29,5.4,0
+99,Sep 2025,Foundation,Arts,Prior funder,45,9.8,1
+100,Jun 2026,Foundation,Arts,Prior funder,414,7.2,0
+101,Sep 2026,State,Education,New funder,47,6.1,0
+102,Nov 2025,Corporate,Health,Prior funder,205,5.2,0
+103,Nov 2026,Foundation,Education,Prior funder,99,7.7,0
+104,Sep 2025,Foundation,Education,Prior funder,214,6.6,0
+105,Apr 2025,Foundation,Health,Prior funder,386,3.9,1
+106,Aug 2025,Federal,Arts,New funder,270,8.1,0
+107,Mar 2025,State,Education,Prior funder,205,7.7,1
+108,Jun 2025,Corporate,Education,Prior funder,177,7.4,1
+109,Nov 2026,Federal,Environment,New funder,313,8.0,0
+110,Feb 2025,Foundation,Education,New funder,160,5.2,0
+111,Apr 2025,Foundation,Environment,Prior funder,150,6.6,1
+112,Dec 2025,Foundation,Education,New funder,51,5.3,1
+113,Oct 2026,Corporate,Social services,Prior funder,429,6.4,0
+114,Nov 2026,Corporate,Health,New funder,157,4.0,0
+115,Jul 2025,Federal,Education,Prior funder,368,6.9,0
+116,Jul 2026,Corporate,Arts,New funder,89,5.6,0
+117,Dec 2026,Foundation,Education,New funder,178,7.7,1
+118,Apr 2025,State,Arts,Prior funder,347,6.7,0
+119,Aug 2026,Federal,Social services,Prior funder,53,7.8,1
+120,Dec 2025,Foundation,Health,New funder,10,4.5,0
+121,Jun 2025,Foundation,Arts,Prior funder,181,4.7,1
+122,Aug 2026,Corporate,Education,New funder,426,2.3,0
+123,Jun 2026,Foundation,Education,New funder,88,7.1,1
+124,Jan 2025,Corporate,Social services,New funder,213,7.3,0
+125,Feb 2025,Foundation,Health,Prior funder,10,5.3,1
+126,Oct 2025,State,Social services,Prior funder,258,6.4,0
+127,Jan 2025,State,Health,New funder,147,4.3,0
+128,Feb 2026,Foundation,Social services,New funder,215,4.1,0
+129,Jul 2026,Foundation,Arts,New funder,46,8.1,0
+130,Apr 2025,Foundation,Environment,New funder,102,4.4,0
+131,Jul 2025,Federal,Environment,New funder,271,6.3,1
+132,Aug 2026,Foundation,Education,New funder,180,6.8,0
+133,Jun 2026,State,Arts,New funder,223,3.6,0
+134,Mar 2025,Federal,Social services,Prior funder,486,2.8,0
+135,Jul 2025,Federal,Social services,New funder,61,4.2,0
+136,Mar 2026,Federal,Education,Prior funder,177,6.7,0
+137,May 2025,Federal,Education,Prior funder,158,5.6,1
+138,Dec 2025,Foundation,Education,New funder,58,8.4,1
+139,Nov 2025,State,Social services,Prior funder,196,10.0,0
+140,Jul 2025,Foundation,Social services,New funder,64,7.2,0
+141,Jan 2025,Federal,Health,Prior funder,29,8.6,1
+142,Aug 2025,Corporate,Social services,Prior funder,523,5.9,0
+143,May 2025,Foundation,Health,New funder,188,6.2,0
+144,Apr 2025,State,Social services,Prior funder,187,8.6,0
+145,Oct 2026,Federal,Health,Prior funder,176,5.6,1
+146,May 2026,Foundation,Arts,Prior funder,108,8.0,1
+147,Jun 2026,State,Health,New funder,301,7.2,0
+148,Jun 2026,Foundation,Health,New funder,36,6.2,1
+149,Oct 2025,Foundation,Environment,New funder,265,7.3,0
+150,Oct 2026,Foundation,Social services,New funder,10,5.5,1
+151,Sep 2026,Corporate,Arts,New funder,58,7.8,1
+152,Apr 2025,State,Health,Prior funder,164,8.5,0
+153,May 2025,Foundation,Social services,New funder,146,8.1,1
+154,Jan 2026,Federal,Education,New funder,103,5.1,0
+155,Feb 2026,Corporate,Social services,New funder,233,4.0,0
+156,Oct 2026,Foundation,Health,New funder,24,3.2,0
+157,Oct 2026,Foundation,Arts,Prior funder,559,5.8,1
+158,Aug 2025,Federal,Arts,New funder,222,5.1,0
+159,Dec 2025,Corporate,Health,New funder,178,7.2,0
+160,Dec 2025,State,Arts,Prior funder,341,7.7,0
+161,Nov 2026,Foundation,Arts,Prior funder,331,9.9,1
+162,Jun 2026,Corporate,Environment,Prior funder,167,4.1,0
+163,Jan 2026,Foundation,Arts,New funder,119,6.7,0
+164,Dec 2025,Corporate,Health,New funder,71,7.3,0
+165,Dec 2025,Foundation,Health,New funder,10,6.6,0
+166,Apr 2025,State,Health,Prior funder,117,4.2,0
+167,Jun 2025,Foundation,Education,Prior funder,44,9.7,1
+168,Nov 2026,Foundation,Health,New funder,324,8.6,0
+169,Mar 2025,Foundation,Arts,Prior funder,123,5.3,0
+170,May 2026,Corporate,Education,New funder,72,5.2,0
+171,Feb 2025,Foundation,Social services,New funder,10,9.4,1
+172,Nov 2026,Foundation,Environment,New funder,247,7.9,0
+173,Jul 2026,State,Education,Prior funder,74,8.9,1
+174,Oct 2026,Federal,Social services,Prior funder,128,3.5,0
+175,Sep 2025,State,Health,Prior funder,10,5.7,0
+176,Jan 2026,State,Environment,Prior funder,55,7.1,1
+177,Apr 2025,Foundation,Health,New funder,10,5.5,0
+178,Dec 2026,Foundation,Education,Prior funder,49,6.5,1
+179,Nov 2025,State,Health,Prior funder,10,10.0,1
+180,May 2025,Federal,Arts,Prior funder,10,9.6,1
+181,Apr 2026,Foundation,Social services,Prior funder,23,5.7,1
+182,Aug 2025,Foundation,Health,New funder,179,10.0,0
+183,Jan 2025,Federal,Health,New funder,165,7.2,0
+184,Mar 2026,Foundation,Environment,New funder,190,5.5,0
+185,Sep 2026,Foundation,Education,Prior funder,128,4.2,0
+186,May 2025,Foundation,Environment,New funder,10,7.6,0
+187,Oct 2026,Foundation,Education,Prior funder,241,5.0,0
+188,Mar 2025,State,Health,New funder,173,5.1,1
+189,Dec 2026,State,Education,Prior funder,188,3.6,0
+190,Nov 2025,State,Health,New funder,257,7.0,1
+191,Dec 2026,Corporate,Health,Prior funder,138,4.5,0
+192,Jan 2026,Federal,Environment,Prior funder,327,6.7,0
+193,Jun 2025,Foundation,Health,New funder,209,9.1,1
+194,Aug 2025,Foundation,Arts,New funder,83,4.1,0
+195,Dec 2025,Corporate,Social services,Prior funder,338,7.8,1
+196,Apr 2025,Corporate,Arts,Prior funder,249,5.3,0
+197,Sep 2025,State,Environment,Prior funder,10,5.4,0
+198,Aug 2026,Federal,Education,Prior funder,10,6.6,1
+199,Feb 2026,Foundation,Social services,New funder,178,5.6,0
+200,Apr 2026,State,Health,Prior funder,226,5.2,0
+201,Jun 2026,Corporate,Health,New funder,201,7.6,1
+202,May 2025,Foundation,Social services,Prior funder,111,6.0,0
+203,Sep 2026,Foundation,Arts,New funder,46,1.1,0
+204,Jun 2026,Foundation,Arts,New funder,102,7.4,1
+205,Jan 2026,State,Health,Prior funder,141,2.3,0
+206,Jun 2025,Foundation,Education,Prior funder,96,8.0,1
+207,Nov 2026,State,Social services,New funder,207,4.5,0
+208,Mar 2026,State,Social services,New funder,56,5.8,0
+209,Oct 2025,State,Environment,New funder,271,8.3,0
+210,Dec 2026,Foundation,Arts,New funder,10,7.0,1
+211,Jul 2026,Foundation,Education,New funder,176,8.3,1
+212,Nov 2026,Foundation,Health,Prior funder,229,6.2,1
+213,Aug 2025,Federal,Health,New funder,10,3.5,0
+214,Feb 2025,Federal,Social services,Prior funder,137,5.3,0
+215,Nov 2026,Foundation,Health,Prior funder,25,5.2,0
+216,Jan 2025,Federal,Education,New funder,125,4.3,1
+217,Aug 2026,Foundation,Education,Prior funder,174,3.3,0
+218,Oct 2026,Foundation,Arts,New funder,10,6.7,1
+219,May 2025,Federal,Social services,Prior funder,258,6.8,1
+220,Apr 2025,Foundation,Health,Prior funder,31,6.4,1
+221,Jul 2026,Foundation,Education,Prior funder,118,5.7,0
+222,Dec 2026,Foundation,Education,New funder,196,6.4,0
+223,Jan 2026,Foundation,Social services,New funder,226,8.9,0
+224,Aug 2025,State,Education,New funder,205,7.9,0
+225,Oct 2025,Foundation,Education,Prior funder,107,5.7,1
+226,Apr 2025,Federal,Health,Prior funder,93,8.3,0
+227,Jan 2025,State,Health,New funder,161,6.7,0
+228,Mar 2025,State,Education,Prior funder,10,6.5,0
+229,May 2026,Foundation,Environment,Prior funder,152,7.9,1
+230,Sep 2026,Federal,Health,Prior funder,234,8.0,0
+231,Aug 2025,Foundation,Social services,New funder,162,5.6,0
+232,Dec 2025,Federal,Arts,Prior funder,201,4.2,1
+233,Dec 2026,Federal,Health,Prior funder,115,4.9,0
+234,May 2026,Foundation,Social services,Prior funder,214,4.6,1
+235,Apr 2025,Federal,Social services,New funder,10,7.8,0
+236,Apr 2026,Federal,Arts,New funder,184,5.2,0
+237,Oct 2026,Corporate,Arts,Prior funder,10,9.0,0
+238,Jul 2025,State,Health,Prior funder,68,8.3,1
+239,Mar 2025,Corporate,Social services,Prior funder,28,5.0,0
+240,Apr 2025,Foundation,Education,New funder,295,7.2,0
+241,Jan 2025,State,Education,Prior funder,10,9.1,1
+242,May 2025,Corporate,Health,Prior funder,150,8.4,0
+243,Jul 2025,Corporate,Social services,New funder,227,10.0,1
+244,Nov 2026,Corporate,Arts,New funder,280,5.2,0
+245,Sep 2026,Corporate,Education,Prior funder,93,5.0,1
+246,Aug 2026,Foundation,Education,Prior funder,337,2.8,1
+247,Jul 2025,Foundation,Education,New funder,224,4.3,1
+248,Feb 2025,Foundation,Social services,New funder,337,6.9,1
+249,Jul 2026,Foundation,Social services,New funder,255,9.3,0
+250,Oct 2025,Foundation,Environment,New funder,280,4.6,0
+251,Jul 2026,Foundation,Arts,Prior funder,28,5.5,0
+252,Jan 2025,State,Education,New funder,108,7.2,0
+253,Jan 2025,Foundation,Health,New funder,186,4.3,1
+254,Nov 2026,State,Health,New funder,186,3.6,0
+255,Aug 2026,State,Health,Prior funder,10,7.8,1
+256,Apr 2025,Corporate,Education,Prior funder,13,5.4,0
+257,Jan 2026,State,Health,Prior funder,156,9.2,1
+258,Mar 2025,State,Social services,New funder,106,7.1,1
+259,Oct 2026,Foundation,Social services,New funder,10,6.7,0
+260,Nov 2026,Foundation,Social services,Prior funder,244,5.7,0
+261,Nov 2026,Foundation,Social services,New funder,147,5.0,0
+262,Aug 2025,Foundation,Arts,Prior funder,73,7.0,1
+263,Nov 2025,Foundation,Education,New funder,354,5.3,0
+264,Jul 2025,Foundation,Health,New funder,271,7.4,0
+265,Apr 2026,State,Arts,Prior funder,190,5.4,0
+266,Dec 2026,Federal,Education,Prior funder,10,6.5,1
+267,Sep 2026,Foundation,Education,New funder,276,7.9,0
+268,Oct 2026,Foundation,Health,New funder,164,3.9,0
+269,Jun 2026,Foundation,Education,Prior funder,258,6.0,1
+270,Jun 2025,Foundation,Health,New funder,199,6.1,0
+271,Apr 2026,Federal,Health,Prior funder,185,7.2,1
+272,Sep 2025,Foundation,Health,Prior funder,116,6.0,1
+273,Mar 2025,State,Environment,Prior funder,308,2.8,0
+274,Dec 2025,Foundation,Arts,New funder,244,7.3,0
+275,Oct 2025,Corporate,Education,New funder,176,2.2,0
+276,Nov 2025,Foundation,Arts,Prior funder,186,7.4,1
+277,Feb 2025,Federal,Health,New funder,92,6.5,1
+278,Apr 2026,Foundation,Education,New funder,10,9.4,0
+279,May 2026,Foundation,Health,Prior funder,147,7.3,0
+280,Dec 2025,Corporate,Health,New funder,287,9.3,0
+281,Apr 2025,State,Environment,New funder,138,4.9,0
+282,Feb 2026,Federal,Education,Prior funder,257,8.3,0
+283,Feb 2026,Foundation,Environment,Prior funder,29,3.0,1
+284,Mar 2026,Federal,Arts,New funder,61,1.9,0
+285,Feb 2025,Federal,Arts,Prior funder,378,10.0,0
+286,Aug 2026,Foundation,Social services,Prior funder,243,5.6,0
+287,Jan 2025,Foundation,Arts,New funder,33,6.3,0
+288,Feb 2026,Foundation,Social services,Prior funder,220,7.2,0
+289,Oct 2026,State,Arts,Prior funder,153,10.0,0
+290,Aug 2026,Foundation,Education,Prior funder,268,4.4,0
+291,Apr 2025,Foundation,Social services,New funder,205,6.5,1
+292,Sep 2025,State,Education,Prior funder,281,4.6,1
+293,Dec 2025,Foundation,Health,New funder,185,6.2,1
+294,Aug 2026,Foundation,Education,New funder,10,8.8,1
+295,Aug 2026,Foundation,Health,New funder,299,6.8,0
+296,Aug 2025,Corporate,Health,New funder,95,4.5,0
+297,Aug 2026,Federal,Health,New funder,208,6.7,0
+298,Sep 2026,Foundation,Social services,New funder,156,8.3,1
+299,Oct 2025,Federal,Health,New funder,56,8.6,0
+300,Oct 2025,Foundation,Health,New funder,39,6.1,1
+301,May 2026,Federal,Education,New funder,81,8.6,0
+302,Jan 2025,Federal,Health,Prior funder,297,8.0,1
+303,Nov 2026,State,Health,Prior funder,29,7.3,1
+304,Jun 2025,Foundation,Social services,New funder,297,5.9,1
+305,Jan 2025,State,Health,New funder,288,9.1,0
+306,Jan 2026,Corporate,Social services,New funder,126,7.7,1
+307,Feb 2026,Foundation,Education,Prior funder,140,9.0,1
+308,Jul 2025,Federal,Education,New funder,175,8.1,1
+309,Jan 2026,Federal,Health,New funder,78,10.0,0
+310,Aug 2026,State,Environment,Prior funder,124,7.2,1
+311,Sep 2025,State,Education,New funder,167,6.0,0
+312,Dec 2025,Foundation,Social services,New funder,83,4.1,0
+313,Oct 2026,Federal,Health,New funder,70,8.6,1
+314,Oct 2026,Foundation,Social services,Prior funder,10,6.9,1
+315,Sep 2026,Foundation,Environment,New funder,176,6.7,0
+316,May 2025,Foundation,Health,Prior funder,10,8.0,1
+317,Apr 2026,Foundation,Arts,New funder,243,10.0,1
+318,Dec 2025,Foundation,Health,New funder,178,6.1,0
+319,Dec 2026,Foundation,Health,Prior funder,10,5.5,0
+320,Dec 2025,Foundation,Environment,Prior funder,10,4.9,1
+321,Sep 2026,Foundation,Health,New funder,228,8.5,1
+322,Apr 2026,Federal,Health,Prior funder,10,4.5,1
+323,Oct 2025,State,Arts,Prior funder,140,2.6,0
+324,May 2026,Foundation,Social services,New funder,308,9.0,0
+325,Jun 2025,Corporate,Education,New funder,238,6.4,0
+326,Aug 2026,State,Health,New funder,219,4.5,0
+327,Aug 2026,Federal,Arts,New funder,218,8.0,0
+328,Jun 2025,Federal,Education,New funder,386,4.0,0
+329,Aug 2025,Foundation,Health,Prior funder,194,6.3,1
+330,Jul 2025,Federal,Environment,Prior funder,117,5.0,1
+331,Oct 2026,Foundation,Arts,Prior funder,15,6.1,1
+332,Aug 2026,Foundation,Social services,Prior funder,169,3.6,0
+333,Oct 2025,State,Social services,Prior funder,191,7.7,0
+334,Jan 2025,Federal,Education,Prior funder,42,3.7,0
+335,Nov 2026,Foundation,Health,Prior funder,195,6.4,0
+336,May 2026,Federal,Arts,Prior funder,119,3.9,0
+337,Jan 2025,Foundation,Social services,Prior funder,176,5.7,0
+338,Mar 2025,State,Environment,New funder,96,7.3,1
+339,Aug 2026,Foundation,Education,New funder,155,5.3,0
+340,Dec 2026,Corporate,Environment,New funder,89,10.0,1
+341,Aug 2025,Foundation,Social services,Prior funder,38,5.8,0
+342,Jun 2025,Foundation,Health,Prior funder,300,8.4,0
+343,Nov 2026,Federal,Health,New funder,235,6.2,0
+344,Aug 2026,Corporate,Health,New funder,31,4.5,0
+345,Nov 2025,State,Health,New funder,218,4.2,0
+346,Dec 2025,Foundation,Education,New funder,44,7.2,0
+347,Apr 2025,Federal,Arts,New funder,298,8.2,1
+348,Jun 2026,Federal,Environment,Prior funder,37,7.8,1
+349,Sep 2025,Foundation,Health,Prior funder,10,5.9,0
+350,Aug 2025,Federal,Education,New funder,138,8.4,1
+351,Feb 2026,Foundation,Environment,Prior funder,239,4.7,0
+352,Feb 2025,Federal,Health,New funder,10,7.3,0
+353,May 2026,State,Health,New funder,147,7.9,0
+354,May 2025,Federal,Education,New funder,227,9.1,0
+355,Jan 2026,Federal,Social services,New funder,75,3.8,0
+356,Jul 2025,Corporate,Arts,Prior funder,182,7.3,0
+357,Oct 2026,State,Education,New funder,161,2.9,0
+358,Sep 2026,Foundation,Arts,New funder,340,4.7,0
+359,Jun 2025,Corporate,Social services,New funder,264,8.9,1
+360,May 2026,Federal,Health,New funder,292,7.4,0
+361,Dec 2026,State,Health,Prior funder,134,4.5,0
+362,Dec 2025,Foundation,Social services,Prior funder,84,8.0,1
+363,Jul 2026,Foundation,Arts,New funder,44,7.6,0
+364,Jul 2026,Corporate,Education,Prior funder,257,4.2,0
+365,Oct 2025,State,Health,Prior funder,67,8.1,1
+366,Dec 2026,Foundation,Environment,Prior funder,75,5.2,1
+367,Dec 2026,Foundation,Education,New funder,224,6.7,1
+368,May 2025,Foundation,Arts,Prior funder,305,7.9,0
+369,Oct 2025,State,Social services,New funder,67,6.7,0
+370,Aug 2025,Corporate,Arts,New funder,194,5.9,0
+371,Aug 2026,Foundation,Arts,Prior funder,49,5.5,0
+372,Jul 2026,Foundation,Social services,New funder,85,5.3,0
+373,Apr 2026,Foundation,Health,New funder,356,8.4,0
+374,Apr 2025,Foundation,Health,New funder,304,7.3,0
+375,Sep 2026,Foundation,Social services,New funder,10,3.1,0
+376,May 2025,Foundation,Education,New funder,130,6.4,1
+377,Nov 2026,Foundation,Education,New funder,54,7.2,0
+378,Oct 2025,Foundation,Education,New funder,291,6.1,0
+379,Oct 2025,State,Social services,New funder,10,8.0,0
+380,Nov 2026,State,Arts,Prior funder,56,7.6,1
+381,Apr 2026,Foundation,Education,New funder,241,6.6,0
+382,Feb 2026,Federal,Arts,New funder,24,5.6,0
+383,May 2025,Federal,Education,New funder,10,6.8,0
+384,Mar 2026,Corporate,Education,New funder,35,7.9,0
+385,Feb 2025,Foundation,Arts,New funder,63,5.4,0
+386,Nov 2025,Federal,Social services,Prior funder,72,8.3,1
+387,Jul 2026,Foundation,Social services,New funder,231,4.8,1
+388,Sep 2025,State,Social services,New funder,113,3.7,0
+389,Aug 2025,Foundation,Health,New funder,145,3.6,0
+390,Jan 2025,Corporate,Arts,Prior funder,152,5.7,0
+391,Aug 2026,Foundation,Education,Prior funder,153,5.9,1
+392,Jul 2026,Foundation,Education,Prior funder,280,8.2,0
+393,Feb 2025,Corporate,Education,Prior funder,64,2.8,0
+394,Jul 2025,Foundation,Social services,Prior funder,70,8.1,1
+395,Feb 2026,Foundation,Education,Prior funder,72,8.2,1
+396,Feb 2025,Foundation,Education,Prior funder,317,8.2,0
+397,Jun 2026,Federal,Environment,New funder,285,8.5,0
+398,Jun 2025,Foundation,Social services,New funder,53,7.4,0
+399,Jul 2025,State,Health,New funder,81,6.2,0
+400,Dec 2026,State,Education,New funder,54,8.2,0
+401,Sep 2026,State,Social services,New funder,298,6.5,0
+402,Apr 2026,Corporate,Arts,New funder,51,4.0,0
+403,Apr 2025,Foundation,Education,Prior funder,202,7.0,1
+404,Sep 2026,Foundation,Arts,New funder,338,5.2,0
+405,Jun 2025,Foundation,Arts,Prior funder,177,5.8,1
+406,Sep 2026,Federal,Environment,Prior funder,72,3.9,0
+407,Oct 2026,State,Social services,New funder,218,6.8,0
+408,Aug 2026,Foundation,Social services,New funder,10,7.0,0
+409,Oct 2025,State,Environment,New funder,51,6.6,0
+410,Oct 2026,Foundation,Health,Prior funder,88,5.3,1
+411,Jan 2025,Federal,Health,New funder,126,7.7,0
+412,Feb 2025,Foundation,Social services,Prior funder,10,4.9,1
+413,Feb 2026,Foundation,Education,Prior funder,123,7.3,1
+414,Aug 2025,Foundation,Arts,Prior funder,153,9.9,0
+415,Feb 2026,Foundation,Social services,New funder,309,6.5,0
+416,Apr 2025,Federal,Health,New funder,126,5.6,0
+417,Aug 2025,Foundation,Health,Prior funder,28,4.9,0
+418,Oct 2025,Foundation,Social services,Prior funder,365,6.5,0
+419,Apr 2026,State,Environment,Prior funder,15,4.4,0
+420,Dec 2025,Federal,Health,Prior funder,145,5.9,1
+421,Jan 2025,State,Education,Prior funder,227,8.4,1
+422,Aug 2025,Federal,Health,Prior funder,204,7.4,1
+423,Mar 2026,State,Social services,Prior funder,180,10.0,0
+424,Jun 2026,Federal,Health,Prior funder,110,4.9,1
+425,Jun 2026,State,Environment,Prior funder,138,6.4,1
+426,Mar 2025,Foundation,Health,New funder,42,4.4,1
+427,Jun 2026,Foundation,Social services,New funder,222,3.0,0
+428,Feb 2025,Corporate,Health,Prior funder,254,3.3,0
+429,Mar 2026,Federal,Arts,Prior funder,52,6.1,1
+430,Nov 2026,Foundation,Health,Prior funder,10,5.6,0
+431,Jun 2025,Foundation,Environment,New funder,110,6.9,0
+432,Mar 2026,Foundation,Social services,Prior funder,10,5.7,1
+433,Oct 2026,State,Social services,New funder,28,3.2,0
+434,Jan 2026,Foundation,Health,Prior funder,46,3.3,1
+435,Aug 2025,Foundation,Environment,Prior funder,42,6.4,0
+436,Sep 2026,Federal,Education,New funder,203,9.4,0
+437,Nov 2025,Foundation,Health,New funder,277,4.8,0
+438,Dec 2025,Foundation,Social services,Prior funder,364,5.5,0
+439,Jun 2026,Foundation,Environment,New funder,145,7.7,1
+440,Jun 2026,Foundation,Environment,Prior funder,135,5.0,1
+441,Oct 2025,Corporate,Education,Prior funder,184,3.7,0
+442,May 2025,State,Social services,Prior funder,234,7.0,0
+443,Nov 2026,Foundation,Health,Prior funder,165,4.4,1
+444,Feb 2025,State,Social services,New funder,221,9.7,0
+445,Jan 2026,Federal,Health,Prior funder,260,5.8,0
+446,Feb 2026,State,Environment,New funder,152,7.8,1
+447,Jul 2025,State,Health,New funder,10,5.4,0
+448,Sep 2025,Federal,Health,Prior funder,10,8.3,1
+449,Sep 2026,Corporate,Social services,Prior funder,85,8.5,1
+450,Oct 2025,Foundation,Environment,Prior funder,233,7.2,1
+451,Apr 2025,State,Arts,New funder,287,7.5,0
+452,Oct 2026,Federal,Environment,Prior funder,162,7.2,1
+453,Dec 2026,State,Arts,Prior funder,199,9.3,1
+454,Jul 2026,Federal,Education,New funder,158,6.0,1
+455,Apr 2025,Foundation,Health,New funder,210,6.8,0
+456,Sep 2026,Foundation,Education,New funder,166,4.7,1
+457,Aug 2026,State,Education,New funder,191,3.7,0
+458,Aug 2025,State,Health,New funder,81,7.9,0
+459,Jan 2026,Corporate,Environment,New funder,401,4.3,0
+460,Apr 2025,Corporate,Environment,New funder,323,7.9,0
+461,Feb 2026,Federal,Education,Prior funder,201,7.2,0
+462,Nov 2025,Corporate,Education,Prior funder,71,6.0,0
+463,Nov 2025,Federal,Social services,Prior funder,334,8.7,0
+464,Dec 2026,Foundation,Education,Prior funder,106,3.9,0
+465,Mar 2026,Foundation,Health,Prior funder,232,4.1,0
+466,Jan 2026,Foundation,Education,Prior funder,191,4.7,0
+467,Aug 2025,Foundation,Education,Prior funder,182,6.4,0
+468,Mar 2026,Federal,Arts,Prior funder,212,6.4,0
+469,Mar 2026,Foundation,Health,Prior funder,209,9.8,1
+470,Oct 2026,Corporate,Arts,Prior funder,207,5.1,0
+471,Apr 2025,Federal,Social services,New funder,268,6.7,0
+472,Mar 2026,Foundation,Health,Prior funder,228,6.7,0
+473,Aug 2025,Foundation,Environment,New funder,175,6.1,0
+474,Jan 2026,Federal,Education,New funder,11,7.3,0
+475,Feb 2026,Corporate,Education,Prior funder,233,9.3,1
+476,Mar 2025,Corporate,Social services,Prior funder,336,6.5,0
+477,Dec 2025,Corporate,Health,New funder,29,3.4,0
+478,Mar 2025,Federal,Education,New funder,382,8.5,0
+479,Dec 2026,State,Health,New funder,112,7.5,0
+480,Aug 2025,Federal,Education,New funder,183,6.8,0
+481,Oct 2025,Foundation,Environment,Prior funder,30,3.5,1
+482,Apr 2026,Foundation,Education,Prior funder,375,9.6,1
+483,Jun 2025,Foundation,Education,Prior funder,139,5.5,1
+484,Mar 2025,State,Social services,New funder,130,5.5,0
+485,Nov 2025,Federal,Education,New funder,174,5.4,1
+486,Oct 2026,Corporate,Education,New funder,125,9.1,0
+487,Feb 2026,State,Environment,Prior funder,39,8.8,1
+488,Apr 2025,State,Arts,Prior funder,10,7.6,1
+489,Jul 2025,Federal,Environment,New funder,10,7.7,0
+490,Nov 2026,State,Social services,New funder,200,6.8,1
+491,Sep 2025,Foundation,Arts,Prior funder,277,8.5,1
+492,Feb 2025,Federal,Health,Prior funder,273,6.2,1
+493,Oct 2025,Foundation,Education,Prior funder,299,8.7,1
+494,Feb 2026,Foundation,Education,New funder,301,8.1,1
+495,May 2025,Foundation,Arts,New funder,131,6.7,0
+496,Aug 2026,Federal,Social services,New funder,63,7.8,1
+497,Jul 2026,Foundation,Health,Prior funder,14,8.9,1
+498,Jul 2025,State,Environment,Prior funder,145,7.9,1
+499,Oct 2025,Federal,Education,New funder,47,8.3,0
+500,Oct 2025,Foundation,Social services,Prior funder,144,6.9,0
+501,Nov 2026,Federal,Health,New funder,195,7.6,0
+502,Dec 2025,Foundation,Arts,Prior funder,91,7.7,1
+503,Jun 2025,Corporate,Social services,Prior funder,106,6.6,0
+504,Sep 2025,State,Health,New funder,301,6.0,0
+505,Apr 2026,Corporate,Education,New funder,121,3.7,0
+506,Sep 2025,Corporate,Health,New funder,220,7.7,0
+507,Jul 2025,State,Social services,Prior funder,191,7.1,1
+508,Apr 2025,Foundation,Education,New funder,95,7.4,1
+509,Oct 2026,Foundation,Health,New funder,65,7.4,1
+510,Jul 2026,Foundation,Health,Prior funder,222,6.9,1
+511,Nov 2025,Foundation,Environment,New funder,211,10.0,1
+512,Feb 2026,State,Health,Prior funder,141,3.9,1
+513,Mar 2026,Foundation,Health,New funder,271,5.7,0
+514,Aug 2026,State,Environment,New funder,142,8.9,0
+515,Oct 2025,Corporate,Social services,Prior funder,62,10.0,1
+516,Jan 2026,State,Health,Prior funder,219,7.7,0
+517,May 2026,Federal,Education,Prior funder,83,6.8,1
+518,Jan 2026,Federal,Social services,New funder,72,8.5,0
+519,Sep 2026,Foundation,Social services,Prior funder,381,6.3,1
+520,May 2025,Foundation,Social services,New funder,132,6.1,0
+521,Feb 2025,Federal,Health,Prior funder,10,3.0,0
+522,Jul 2025,Corporate,Health,Prior funder,151,2.5,0
+523,May 2026,Federal,Education,Prior funder,10,4.6,1
+524,Oct 2026,Foundation,Social services,Prior funder,146,4.3,1
+525,Jun 2026,Foundation,Education,New funder,152,4.4,0
+526,Sep 2026,Federal,Education,New funder,95,6.2,1
+527,Apr 2025,Foundation,Arts,New funder,178,4.2,0
+528,Jan 2026,State,Arts,New funder,190,7.7,0
+529,Mar 2026,Foundation,Education,New funder,224,8.3,1
+530,May 2025,Federal,Education,New funder,10,7.2,1
+531,Mar 2026,Federal,Education,Prior funder,255,4.7,0
+532,Nov 2026,Foundation,Social services,New funder,140,4.1,0
+533,Mar 2025,Corporate,Arts,New funder,191,4.5,0
+534,Jul 2026,Federal,Social services,New funder,221,10.0,0
+535,Feb 2025,Foundation,Arts,New funder,115,9.3,1
+536,Dec 2025,State,Social services,Prior funder,330,7.7,1
+537,Jan 2025,Corporate,Education,New funder,178,7.4,1
+538,Apr 2026,Foundation,Arts,New funder,10,7.7,0
+539,Sep 2026,Foundation,Social services,Prior funder,78,4.4,0
+540,Oct 2025,Foundation,Arts,New funder,39,6.8,0
+541,Aug 2026,Foundation,Education,New funder,225,5.3,0
+542,Aug 2026,Federal,Environment,New funder,140,7.0,0
+543,Nov 2026,Foundation,Education,Prior funder,10,7.8,1
+544,Aug 2025,Federal,Health,Prior funder,354,6.6,0
+545,Mar 2025,State,Arts,Prior funder,113,6.5,1
+546,Jan 2026,Foundation,Arts,Prior funder,184,8.0,0
+547,Dec 2025,State,Health,Prior funder,43,5.9,0
+548,Nov 2026,State,Health,Prior funder,224,6.5,1
+549,Aug 2026,Corporate,Health,New funder,125,4.9,1
+550,May 2026,Foundation,Social services,New funder,10,7.1,1
+551,Sep 2026,Foundation,Social services,New funder,257,5.7,0
+552,Aug 2026,Foundation,Health,New funder,10,4.6,0
+553,Dec 2025,Corporate,Social services,New funder,158,7.2,1
+554,Dec 2025,Foundation,Environment,New funder,221,7.1,1
+555,Jul 2026,Foundation,Education,New funder,264,4.2,0
+556,Feb 2026,Corporate,Health,New funder,10,5.0,0
+557,Jul 2026,Federal,Social services,Prior funder,112,5.7,1
+558,Apr 2026,Federal,Environment,New funder,51,5.0,0
+559,Jul 2025,Foundation,Social services,New funder,72,6.5,0
+560,Feb 2025,Federal,Arts,New funder,232,4.0,0
+561,Jan 2025,Corporate,Education,New funder,308,7.4,0
+562,Sep 2025,Federal,Arts,Prior funder,120,4.6,0
+563,Sep 2026,Foundation,Health,New funder,229,9.2,1
+564,Jan 2026,Foundation,Arts,New funder,236,5.0,0
+565,Aug 2025,State,Social services,Prior funder,306,6.3,0
+566,Jul 2026,Foundation,Environment,Prior funder,105,4.4,0
+567,Nov 2025,State,Social services,New funder,37,7.3,1
+568,Aug 2026,State,Arts,New funder,26,6.9,0
+569,Jun 2026,Federal,Education,New funder,166,8.0,0
+570,May 2025,Corporate,Education,New funder,159,8.4,1
+571,May 2026,Foundation,Health,New funder,103,6.3,1
+572,Mar 2026,Federal,Arts,New funder,91,8.3,0
+573,Jun 2026,Federal,Arts,Prior funder,262,4.5,0
+574,Aug 2026,State,Social services,New funder,226,4.0,1
+575,Jul 2026,Foundation,Health,New funder,188,4.6,0
+576,Dec 2026,Foundation,Health,New funder,335,4.5,0
+577,Jun 2026,Foundation,Education,New funder,31,8.2,1
+578,Nov 2026,Foundation,Health,New funder,150,7.2,1
+579,Jul 2026,Federal,Health,New funder,327,6.7,0
+580,Dec 2025,Corporate,Arts,Prior funder,230,6.4,1
+581,Jan 2025,Foundation,Education,New funder,177,7.2,0
+582,Aug 2026,Foundation,Health,Prior funder,89,5.9,0
+583,Jul 2026,Corporate,Education,Prior funder,332,7.9,1
+584,Nov 2026,Federal,Health,New funder,323,8.4,0
+585,Feb 2026,Corporate,Arts,Prior funder,335,8.2,0
+586,Aug 2025,Foundation,Health,Prior funder,231,6.2,0
+587,Nov 2025,Federal,Arts,New funder,75,7.6,1
+588,Oct 2025,State,Health,Prior funder,247,7.6,1
+589,Aug 2025,Foundation,Education,New funder,185,5.3,0
+590,Aug 2026,Foundation,Education,Prior funder,316,9.4,1
+591,Jan 2026,State,Education,Prior funder,238,8.5,1
+592,Aug 2025,Corporate,Health,Prior funder,234,7.6,1
+593,Feb 2025,State,Health,New funder,10,7.6,0
+594,Aug 2025,State,Arts,Prior funder,237,2.7,0
+595,Nov 2026,Corporate,Health,New funder,232,3.2,0
+596,Apr 2025,Federal,Health,New funder,108,5.0,0
+597,Aug 2025,Foundation,Environment,New funder,10,5.6,1
+598,Oct 2026,Foundation,Social services,Prior funder,170,5.1,1
+599,May 2026,Foundation,Arts,New funder,202,5.5,0
+600,May 2026,State,Arts,New funder,10,8.0,1

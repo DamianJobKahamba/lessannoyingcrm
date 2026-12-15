@@ -1,0 +1,11 @@
+term,odds_ratio,ci_low,ci_high,p_value
+Funder type: State vs Federal,0.866,0.481,1.558,0.6301
+Funder type: Foundation vs Federal,1.555,0.952,2.54,0.0777
+Funder type: Corporate vs Federal,0.872,0.446,1.706,0.689
+Client sector: Education vs Health,1.578,0.96,2.593,0.0719
+Client sector: Social services vs Health,1.018,0.595,1.741,0.949
+Client sector: Arts vs Health,0.73,0.407,1.308,0.2902
+Client sector: Environment vs Health,1.511,0.793,2.882,0.2098
+Funder relationship: Prior funder vs New funder,3.134,2.16,4.548,0.0
+Amount requested (per +1 SD = 105.1 $ thousand),0.631,0.521,0.765,0.0
+Mission alignment score (per +1 SD = 1.8 score (1-10)),2.043,1.669,2.502,0.0
